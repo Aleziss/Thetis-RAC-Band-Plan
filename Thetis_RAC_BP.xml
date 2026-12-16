@@ -1,4 +1,34 @@
 <BandText>
+    <Low>0.1357</Low>
+    <High>0.137399</High>
+    <Name>2200M CW</Name>
+    <TX>true</TX>
+  </BandText>
+  <BandText>
+    <Low>0.1374</Low>
+    <High>0.137599</High>
+    <Name>2200M Digital</Name>
+    <TX>true</TX>
+  </BandText>
+  <BandText>
+    <Low>0.1376</Low>
+    <High>0.1378</High>
+    <Name>2200M QRSS</Name>
+    <TX>true</TX>
+  </BandText>
+  <BandText>
+    <Low>0.472</Low>
+    <High>0.474999</High>
+    <Name>630M CW</Name>
+    <TX>true</TX>
+  </BandText>
+  <BandText>
+    <Low>0.475</Low>
+    <High>0.479</High>
+    <Name>630M CW/Digital</Name>
+    <TX>true</TX>
+  </BandText>
+  <BandText>
     <Low>1.8</Low>
     <High>1.809999</High>
     <Name>160M CW/Digital</Name>
@@ -234,7 +264,7 @@
   </BandText>
     <BandText>
     <Low>21.083</Low>
-    <High>21.082999</High>
+    <High>21.089999</High>
     <Name>15M CW/Digital</Name>
     <TX>true</TX>
   </BandText>
